@@ -1,0 +1,46 @@
+"use client";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { useEffect, useState } from "react";
+import { safeHref } from "@/lib/safe";
+
+export default function Header({ name, groups, menuLabel, closeLabel }) {
+  const path = usePathname();
+  const [open, setOpen] = useState(false);
+  useEffect(() => setOpen(false), [path]);
+  const active = (h) => (h === "/" ? path === "/" : path === h || path.startsWith(`${h}/`));
+
+  const nav = groups.map((g, i) => (
+    <div key={i} className="flex flex-col gap-3 lg:flex-row lg:items-baseline lg:gap-5">
+      <span className="text-sm text-grey">{g.label}</span>
+      <ul className="flex flex-col gap-2 lg:flex-row lg:gap-5">
+        {g.links.map((l, j) => (
+          <li key={j}>
+            <Link href={safeHref(l.href)} onClick={() => setOpen(false)}
+              aria-current={active(l.href) ? "page" : undefined}
+              className="border-b border-transparent pb-0.5 font-display text-2xl transition-colors duration-300 hover:border-charcoal/40 aria-[current=page]:border-charcoal lg:font-sans lg:text-sm lg:font-medium">
+              {l.label}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  ));
+
+  return (
+    <header className="sticky top-0 z-30 border-b border-warm bg-paper/95 backdrop-blur">
+      <div className="shell flex h-18 items-center justify-between gap-6">
+        <Link href="/" className="font-display text-xl font-semibold tracking-tight">{name}</Link>
+        <nav aria-label="Navigasi utama" className="hidden gap-12 lg:flex">{nav}</nav>
+        <button type="button" className="text-sm font-medium lg:hidden" aria-expanded={open} aria-controls="mobile-nav" onClick={() => setOpen(!open)}>
+          {open ? closeLabel : menuLabel}
+        </button>
+      </div>
+      {open && (
+        <nav id="mobile-nav" aria-label="Navigasi seluler" className="shell flex h-[calc(100dvh-4.5rem)] flex-col gap-10 overflow-y-auto border-t border-warm py-10 lg:hidden">
+          {nav}
+        </nav>
+      )}
+    </header>
+  );
+}

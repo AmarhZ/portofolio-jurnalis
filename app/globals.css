@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #171717;
+  --color-paper: #f5f4f0;
+  --color-grey: #858585;
+  --color-warm: #d9d6cf;
+  --font-display: "DM Sans Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper text-charcoal font-sans antialiased; }
+  h1, h2, h3 { @apply font-display; text-wrap: balance; }
+  ::selection { @apply bg-charcoal text-paper; }
+  :focus-visible { outline: 2px solid var(--color-charcoal); outline-offset: 3px; }
+}
+
+@utility display {
+  @apply font-display font-medium leading-[0.95] tracking-[-0.035em];
+}
+
+@layer components {
+  .shell { @apply mx-auto w-full max-w-[1600px] px-5 sm:px-8 lg:px-14; }
+  .grid12 { @apply grid grid-cols-1 gap-x-6 md:grid-cols-12; }
+  .h-page { @apply display text-[clamp(3rem,9vw,8.5rem)]; }
+  .h-section { @apply font-display text-[clamp(1.9rem,3.6vw,3.25rem)] font-medium leading-[1.05] tracking-[-0.025em]; }
+  .lead { @apply text-lg leading-relaxed text-charcoal/75 md:text-xl; }
+  .meta { @apply text-sm text-charcoal/60; }
+  .link { @apply inline-block border-b border-charcoal/30 pb-0.5 text-sm font-medium transition-colors duration-300 hover:border-charcoal; }
+  .btn { @apply inline-flex items-center justify-center bg-charcoal px-6 py-3 text-sm font-medium text-paper transition-opacity duration-300 hover:opacity-80 disabled:opacity-40; }
+  .frame { @apply relative block overflow-hidden bg-warm; }
+  .frame img { @apply h-full w-full object-cover transition duration-700 ease-out; }
+  a:hover .frame img { @apply scale-[1.025]; }
+  .field { @apply w-full border-b border-charcoal/25 bg-transparent py-3 text-base outline-none transition-colors focus:border-charcoal; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

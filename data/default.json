@@ -1,0 +1,704 @@
+{
+  "site": {
+    "name": "Amar Hamzah A",
+    "tagline": "Fotografer dokumenter dan jurnalis",
+    "description": "Fotografer dokumenter dan jurnalis yang merekam masyarakat, lingkungan, dan perubahan sosial di Indonesia.",
+    "email": "halo@domainanda.com"
+  },
+  "nav": {
+    "menuLabel": "Menu",
+    "closeLabel": "Tutup",
+    "groups": [
+      {
+        "label": "Karya",
+        "links": [
+          {
+            "label": "Portfolio",
+            "href": "/portfolio"
+          },
+          {
+            "label": "Photo Essays",
+            "href": "/photo-essays"
+          },
+          {
+            "label": "Journalism",
+            "href": "/journalism"
+          }
+        ]
+      },
+      {
+        "label": "Info",
+        "links": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "About",
+            "href": "/about"
+          },
+          {
+            "label": "Contact",
+            "href": "/contact"
+          }
+        ]
+      }
+    ]
+  },
+  "home": {
+    "heroImage": "/placeholder/01.webp",
+    "heroAlt": "Foto utama contoh",
+    "heroCaption": "Foto contoh. Ganti dengan karya utama Anda.",
+    "title": "Cerita dari jarak dekat",
+    "primaryLabel": "Lihat portofolio",
+    "primaryHref": "/portfolio",
+    "secondaryLabel": "Baca photo essay",
+    "secondaryHref": "/photo-essays",
+    "selectedHeading": "Karya yang dibangun dari kedekatan, waktu, dan kepercayaan.",
+    "tiles": [
+      {
+        "title": "Portfolio",
+        "text": "Seleksi karya dokumenter, potret, dan lanskap.",
+        "image": "/placeholder/04.webp",
+        "href": "/portfolio"
+      },
+      {
+        "title": "Photo Essays",
+        "text": "Cerita panjang yang dituturkan lewat rangkaian foto.",
+        "image": "/placeholder/06.webp",
+        "href": "/photo-essays"
+      },
+      {
+        "title": "Journalism",
+        "text": "Liputan lapangan dan tulisan.",
+        "image": "/placeholder/10.webp",
+        "href": "/journalism"
+      }
+    ],
+    "essaysHeading": "Photo essay terbaru",
+    "essaysLink": "Lihat semua essay",
+    "journalismHeading": "Dari lapangan",
+    "journalismLink": "Lihat semua liputan",
+    "aboutImage": "/placeholder/11.webp",
+    "aboutHeading": "Mendengar dulu, memotret kemudian.",
+    "aboutText": "Saya bekerja pelan: tinggal, mengobrol, dan kembali lagi. Foto lahir dari hubungan itu.",
+    "aboutLink": "Tentang saya"
+  },
+  "portfolio": {
+    "title": "Portfolio",
+    "intro": "Pilihan foto dari kerja dokumenter, potret, dan lanskap. Klik foto untuk memperbesar.",
+    "allLabel": "Semua",
+    "photos": [
+      {
+        "image": "/placeholder/01.webp",
+        "title": "Lereng pagi",
+        "category": "Dokumenter",
+        "location": "Magelang",
+        "year": "2025",
+        "alt": "Foto contoh: Lereng pagi"
+      },
+      {
+        "image": "/placeholder/04.webp",
+        "title": "Menunggu",
+        "category": "Potret",
+        "location": "Demak",
+        "year": "2026",
+        "alt": "Foto contoh: Menunggu"
+      },
+      {
+        "image": "/placeholder/07.webp",
+        "title": "Arus",
+        "category": "Dokumenter",
+        "location": "Banjarmasin",
+        "year": "2025",
+        "alt": "Foto contoh: Arus"
+      },
+      {
+        "image": "/placeholder/10.webp",
+        "title": "Jendela",
+        "category": "Potret",
+        "location": "Bandung",
+        "year": "2026",
+        "alt": "Foto contoh: Jendela"
+      },
+      {
+        "image": "/placeholder/03.webp",
+        "title": "Garis pantai",
+        "category": "Lanskap",
+        "location": "Demak",
+        "year": "2026",
+        "alt": "Foto contoh: Garis pantai"
+      },
+      {
+        "image": "/placeholder/06.webp",
+        "title": "Perahu",
+        "category": "Dokumenter",
+        "location": "Banjarmasin",
+        "year": "2025",
+        "alt": "Foto contoh: Perahu"
+      },
+      {
+        "image": "/placeholder/09.webp",
+        "title": "Kemarau",
+        "category": "Lanskap",
+        "location": "Gunungkidul",
+        "year": "2026",
+        "alt": "Foto contoh: Kemarau"
+      },
+      {
+        "image": "/placeholder/08.webp",
+        "title": "Jalan pulang",
+        "category": "Dokumenter",
+        "location": "Flores",
+        "year": "2026",
+        "alt": "Foto contoh: Jalan pulang"
+      },
+      {
+        "image": "/placeholder/02.webp",
+        "title": "Pasang",
+        "category": "Lanskap",
+        "location": "Demak",
+        "year": "2026",
+        "alt": "Foto contoh: Pasang"
+      }
+    ],
+    "viewer": {
+      "close": "Tutup",
+      "prev": "Sebelumnya",
+      "next": "Berikutnya"
+    }
+  },
+  "essays": {
+    "title": "Photo essays",
+    "intro": "Cerita jangka panjang tentang tempat dan orang-orang yang menghidupinya.",
+    "backLabel": "Semua photo essay",
+    "nextLabel": "Essay berikutnya",
+    "items": [
+      {
+        "title": "Pesisir yang Perlahan Hilang",
+        "slug": "pesisir-yang-perlahan-hilang",
+        "category": "Lingkungan",
+        "location": "Demak",
+        "date": "2026",
+        "credit": "Teks dan foto: Amar Hamzah A",
+        "excerpt": "Kehidupan keluarga nelayan di kampung yang makin sering terendam air pasang.",
+        "cover": "/placeholder/02.webp",
+        "coverAlt": "Foto sampul contoh untuk Pesisir yang Perlahan Hilang",
+        "blocks": [
+          {
+            "type": "teks",
+            "text": "Kehidupan keluarga nelayan di kampung yang makin sering terendam air pasang.\n\nIni adalah teks contoh. Ganti dari panel admin dengan catatan lapangan Anda: siapa yang Anda temui, apa yang terjadi, dan mengapa cerita ini penting.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "foto-penuh",
+            "text": "",
+            "image": "/placeholder/03.webp",
+            "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "kutipan",
+            "text": "Tempatkan satu kutipan narasumber yang paling kuat di sini.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "dua-foto",
+            "text": "",
+            "image": "/placeholder/04.webp",
+            "caption": "Detail.",
+            "image2": "/placeholder/05.webp",
+            "caption2": "Suasana."
+          },
+          {
+            "type": "subjudul",
+            "text": "Setelah hari itu",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "teks",
+            "text": "Lanjutkan cerita dengan perkembangan berikutnya. Blok teks dan foto bisa ditambah, dihapus, dan diurutkan ulang.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          }
+        ]
+      },
+      {
+        "title": "Pagi di Pasar Terapung",
+        "slug": "pagi-di-pasar-terapung",
+        "category": "Budaya",
+        "location": "Banjarmasin",
+        "date": "2025",
+        "credit": "Teks dan foto: Amar Hamzah A",
+        "excerpt": "Para pedagang perempuan menjaga ritme sungai sebelum matahari naik.",
+        "cover": "/placeholder/06.webp",
+        "coverAlt": "Foto sampul contoh untuk Pagi di Pasar Terapung",
+        "blocks": [
+          {
+            "type": "teks",
+            "text": "Para pedagang perempuan menjaga ritme sungai sebelum matahari naik.\n\nIni adalah teks contoh. Ganti dari panel admin dengan catatan lapangan Anda: siapa yang Anda temui, apa yang terjadi, dan mengapa cerita ini penting.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "foto-penuh",
+            "text": "",
+            "image": "/placeholder/07.webp",
+            "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "kutipan",
+            "text": "Tempatkan satu kutipan narasumber yang paling kuat di sini.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "dua-foto",
+            "text": "",
+            "image": "/placeholder/08.webp",
+            "caption": "Detail.",
+            "image2": "/placeholder/09.webp",
+            "caption2": "Suasana."
+          },
+          {
+            "type": "subjudul",
+            "text": "Setelah hari itu",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "teks",
+            "text": "Lanjutkan cerita dengan perkembangan berikutnya. Blok teks dan foto bisa ditambah, dihapus, dan diurutkan ulang.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          }
+        ]
+      },
+      {
+        "title": "Penjaga Gunung",
+        "slug": "penjaga-gunung",
+        "category": "Masyarakat",
+        "location": "Magelang",
+        "date": "2025",
+        "credit": "Teks dan foto: Amar Hamzah A",
+        "excerpt": "Hidup berdampingan dengan gunung api, di antara ritual dan peringatan dini.",
+        "cover": "/placeholder/01.webp",
+        "coverAlt": "Foto sampul contoh untuk Penjaga Gunung",
+        "blocks": [
+          {
+            "type": "teks",
+            "text": "Hidup berdampingan dengan gunung api, di antara ritual dan peringatan dini.\n\nIni adalah teks contoh. Ganti dari panel admin dengan catatan lapangan Anda: siapa yang Anda temui, apa yang terjadi, dan mengapa cerita ini penting.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "foto-penuh",
+            "text": "",
+            "image": "/placeholder/10.webp",
+            "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "kutipan",
+            "text": "Tempatkan satu kutipan narasumber yang paling kuat di sini.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "dua-foto",
+            "text": "",
+            "image": "/placeholder/03.webp",
+            "caption": "Detail.",
+            "image2": "/placeholder/06.webp",
+            "caption2": "Suasana."
+          },
+          {
+            "type": "subjudul",
+            "text": "Setelah hari itu",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "teks",
+            "text": "Lanjutkan cerita dengan perkembangan berikutnya. Blok teks dan foto bisa ditambah, dihapus, dan diurutkan ulang.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          }
+        ]
+      }
+    ]
+  },
+  "journalism": {
+    "title": "Journalism",
+    "intro": "Liputan, reportase, dan catatan lapangan.",
+    "allLabel": "Semua",
+    "backLabel": "Semua liputan",
+    "nextLabel": "Liputan berikutnya",
+    "items": [
+      {
+        "title": "Ketika Sekolah Berjarak Dua Jam Perjalanan",
+        "slug": "ketika-sekolah-berjarak-dua-jam-perjalanan",
+        "category": "Pendidikan",
+        "location": "Nusa Tenggara Timur",
+        "date": "November 2026",
+        "credit": "Teks dan foto: Amar Hamzah A",
+        "excerpt": "Liputan contoh tentang akses pendidikan di wilayah perbukitan.",
+        "cover": "/placeholder/08.webp",
+        "coverAlt": "Foto sampul contoh untuk Ketika Sekolah Berjarak Dua Jam Perjalanan",
+        "blocks": [
+          {
+            "type": "teks",
+            "text": "Liputan contoh tentang akses pendidikan di wilayah perbukitan.\n\nIni adalah teks contoh. Ganti dari panel admin dengan catatan lapangan Anda: siapa yang Anda temui, apa yang terjadi, dan mengapa cerita ini penting.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "foto-penuh",
+            "text": "",
+            "image": "/placeholder/02.webp",
+            "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "kutipan",
+            "text": "Tempatkan satu kutipan narasumber yang paling kuat di sini.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "dua-foto",
+            "text": "",
+            "image": "/placeholder/05.webp",
+            "caption": "Detail.",
+            "image2": "/placeholder/09.webp",
+            "caption2": "Suasana."
+          },
+          {
+            "type": "subjudul",
+            "text": "Setelah hari itu",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "teks",
+            "text": "Lanjutkan cerita dengan perkembangan berikutnya. Blok teks dan foto bisa ditambah, dihapus, dan diurutkan ulang.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          }
+        ]
+      },
+      {
+        "title": "Buruh Angkut di Pelabuhan Lama",
+        "slug": "buruh-angkut-di-pelabuhan-lama",
+        "category": "Ekonomi",
+        "location": "Surabaya",
+        "date": "September 2026",
+        "credit": "Teks dan foto: Amar Hamzah A",
+        "excerpt": "Liputan contoh mengenai pekerja informal dan perubahan wajah pelabuhan.",
+        "cover": "/placeholder/05.webp",
+        "coverAlt": "Foto sampul contoh untuk Buruh Angkut di Pelabuhan Lama",
+        "blocks": [
+          {
+            "type": "teks",
+            "text": "Liputan contoh mengenai pekerja informal dan perubahan wajah pelabuhan.\n\nIni adalah teks contoh. Ganti dari panel admin dengan catatan lapangan Anda: siapa yang Anda temui, apa yang terjadi, dan mengapa cerita ini penting.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "foto-penuh",
+            "text": "",
+            "image": "/placeholder/06.webp",
+            "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "kutipan",
+            "text": "Tempatkan satu kutipan narasumber yang paling kuat di sini.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "dua-foto",
+            "text": "",
+            "image": "/placeholder/07.webp",
+            "caption": "Detail.",
+            "image2": "/placeholder/01.webp",
+            "caption2": "Suasana."
+          },
+          {
+            "type": "subjudul",
+            "text": "Setelah hari itu",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "teks",
+            "text": "Lanjutkan cerita dengan perkembangan berikutnya. Blok teks dan foto bisa ditambah, dihapus, dan diurutkan ulang.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          }
+        ]
+      },
+      {
+        "title": "Air Bersih yang Harus Diantre",
+        "slug": "air-bersih-yang-harus-diantre",
+        "category": "Lingkungan",
+        "location": "Gunungkidul",
+        "date": "Juli 2026",
+        "credit": "Teks dan foto: Amar Hamzah A",
+        "excerpt": "Liputan contoh tentang musim kemarau panjang dan distribusi air.",
+        "cover": "/placeholder/09.webp",
+        "coverAlt": "Foto sampul contoh untuk Air Bersih yang Harus Diantre",
+        "blocks": [
+          {
+            "type": "teks",
+            "text": "Liputan contoh tentang musim kemarau panjang dan distribusi air.\n\nIni adalah teks contoh. Ganti dari panel admin dengan catatan lapangan Anda: siapa yang Anda temui, apa yang terjadi, dan mengapa cerita ini penting.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "foto-penuh",
+            "text": "",
+            "image": "/placeholder/04.webp",
+            "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "kutipan",
+            "text": "Tempatkan satu kutipan narasumber yang paling kuat di sini.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "dua-foto",
+            "text": "",
+            "image": "/placeholder/02.webp",
+            "caption": "Detail.",
+            "image2": "/placeholder/10.webp",
+            "caption2": "Suasana."
+          },
+          {
+            "type": "subjudul",
+            "text": "Setelah hari itu",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "teks",
+            "text": "Lanjutkan cerita dengan perkembangan berikutnya. Blok teks dan foto bisa ditambah, dihapus, dan diurutkan ulang.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          }
+        ]
+      },
+      {
+        "title": "Ruang Latihan di Gang Sempit",
+        "slug": "ruang-latihan-di-gang-sempit",
+        "category": "Budaya",
+        "location": "Bandung",
+        "date": "April 2026",
+        "credit": "Teks dan foto: Amar Hamzah A",
+        "excerpt": "Liputan contoh tentang kelompok teater warga yang bertahan.",
+        "cover": "/placeholder/10.webp",
+        "coverAlt": "Foto sampul contoh untuk Ruang Latihan di Gang Sempit",
+        "blocks": [
+          {
+            "type": "teks",
+            "text": "Liputan contoh tentang kelompok teater warga yang bertahan.\n\nIni adalah teks contoh. Ganti dari panel admin dengan catatan lapangan Anda: siapa yang Anda temui, apa yang terjadi, dan mengapa cerita ini penting.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "foto-penuh",
+            "text": "",
+            "image": "/placeholder/08.webp",
+            "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "kutipan",
+            "text": "Tempatkan satu kutipan narasumber yang paling kuat di sini.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "dua-foto",
+            "text": "",
+            "image": "/placeholder/06.webp",
+            "caption": "Detail.",
+            "image2": "/placeholder/03.webp",
+            "caption2": "Suasana."
+          },
+          {
+            "type": "subjudul",
+            "text": "Setelah hari itu",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          },
+          {
+            "type": "teks",
+            "text": "Lanjutkan cerita dengan perkembangan berikutnya. Blok teks dan foto bisa ditambah, dihapus, dan diurutkan ulang.",
+            "image": "",
+            "caption": "",
+            "image2": "",
+            "caption2": ""
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "title": "About",
+    "intro": "Fotografer dokumenter dan jurnalis yang berbasis di Indonesia.",
+    "portrait": "/placeholder/11.webp",
+    "portraitAlt": "Potret contoh",
+    "bioHeading": "Tentang saya",
+    "bio": "Ini biografi contoh. Ceritakan latar belakang Anda, isu yang Anda ikuti, dan cara Anda bekerja.\n\nTambahkan wilayah liputan, bahasa yang dikuasai, dan kolaborasi yang Anda cari.",
+    "experienceHeading": "Pengalaman",
+    "experience": [
+      {
+        "year": "2024 - kini",
+        "title": "Fotografer lepas",
+        "detail": "Ganti dengan pengalaman Anda"
+      },
+      {
+        "year": "2021 - 2024",
+        "title": "Jurnalis foto",
+        "detail": "Nama media"
+      }
+    ],
+    "recognitionHeading": "Penghargaan dan publikasi",
+    "recognition": [
+      {
+        "year": "Tahun",
+        "title": "Nama penghargaan atau publikasi",
+        "detail": "Penyelenggara atau media"
+      }
+    ],
+    "servicesHeading": "Layanan",
+    "services": [
+      {
+        "title": "Penugasan editorial",
+        "text": "Foto dan reportase untuk media dan lembaga."
+      },
+      {
+        "title": "Dokumentasi",
+        "text": "Proyek dokumenter jangka panjang bersama organisasi."
+      },
+      {
+        "title": "Lisensi foto",
+        "text": "Penggunaan foto untuk buku, pameran, dan publikasi."
+      },
+      {
+        "title": "Lokakarya",
+        "text": "Kelas bercerita lewat foto."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "intro": "Untuk penugasan, kolaborasi, undangan bicara, dan lisensi foto.",
+    "image": "/placeholder/07.webp",
+    "imageAlt": "Foto contoh",
+    "details": [
+      {
+        "label": "Berbasis di",
+        "value": "Yogyakarta, Indonesia"
+      },
+      {
+        "label": "Ketersediaan",
+        "value": "Seluruh Indonesia dan luar negeri"
+      }
+    ],
+    "form": {
+      "name": "Nama",
+      "email": "Email",
+      "subject": "Subjek",
+      "message": "Pesan",
+      "send": "Kirim pesan",
+      "sending": "Mengirim…",
+      "success": "Pesan terkirim. Terima kasih.",
+      "error": "Pesan gagal dikirim. Coba lagi atau kirim lewat email."
+    }
+  },
+  "footer": {
+    "heading": "Punya cerita yang perlu direkam?",
+    "socialLabel": "Ikuti",
+    "socials": [
+      {
+        "label": "Instagram",
+        "href": "https://instagram.com/"
+      },
+      {
+        "label": "YouTube",
+        "href": "https://youtube.com/"
+      }
+    ],
+    "copyright": "© 2026 Amar Hamzah A. Seluruh foto dilindungi hak cipta."
+  }
+}
