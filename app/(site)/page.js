@@ -8,7 +8,7 @@ export default async function Home() {
   return (
     <>
       <section>
-        <Photo src={home.heroImage} alt={home.heroAlt} priority className="h-[56svh] min-h-80 w-full md:h-[calc(100svh-4.5rem-1px)] lg:h-[calc(100svh-5rem-1px)]" />
+        <Photo src={home.heroImage} alt={home.heroAlt} priority className="-mt-[calc(4.5rem+1px)] h-[calc(56svh+4.5rem)] min-h-96 w-full md:h-svh lg:-mt-[calc(5rem+1px)]" />
         <div className="shell grid12 gap-y-8 pt-8 md:pt-12">
           <p className="meta md:col-span-12">{home.heroCaption}</p>
           <h1 className="h-page md:col-span-12">{home.title}</h1>

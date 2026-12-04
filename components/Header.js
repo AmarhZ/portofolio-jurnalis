@@ -7,7 +7,16 @@ import { safeHref } from "@/lib/safe";
 export default function Header({ name, groups, menuLabel, closeLabel }) {
   const path = usePathname();
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   useEffect(() => setOpen(false), [path]);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 10);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, [path]);
+  // Transparan hanya di puncak halaman Home, saat menu ponsel tertutup.
+  const clear = path === "/" && !scrolled && !open;
   const active = (h) => (h === "/" ? path === "/" : path === h || path.startsWith(`${h}/`));
 
   // Tautan beranda selalu diletakkan paling depan, di kelompok mana pun ia diatur di admin.
@@ -24,18 +33,22 @@ export default function Header({ name, groups, menuLabel, closeLabel }) {
   );
 
   return (
-    <header className="sticky top-0 z-30 border-b border-warm bg-paper/95 backdrop-blur">
+    <header className={`sticky top-0 z-30 border-b transition-colors duration-300 ${clear
+      ? "border-transparent bg-transparent text-white [&_:focus-visible]:outline-white"
+      : "border-warm bg-paper/95 text-charcoal backdrop-blur"}`}>
+      {/* Bayangan tipis agar tulisan putih tetap terbaca di atas foto yang terang. */}
+      <div aria-hidden="true" className={`pointer-events-none absolute inset-x-0 top-0 -z-10 h-36 bg-linear-to-b from-black/65 to-transparent transition-opacity duration-300 ${clear ? "opacity-100" : "opacity-0"}`} />
       <div className="shell flex h-18 items-center justify-between gap-8 lg:h-20">
         <Link href="/" className="whitespace-nowrap font-display text-xl font-semibold tracking-tight">{name}</Link>
 
         <nav aria-label="Navigasi utama" className="-mr-3 hidden h-full items-center lg:flex">
           {ordered.map((g, i) => (
             <div key={i} className="flex h-full items-center">
-              {i > 0 && <span aria-hidden="true" className="mx-3 h-4 w-px bg-grey/40 xl:mx-5" />}
+              {i > 0 && <span aria-hidden="true" className="mx-3 h-4 w-px bg-current opacity-30 xl:mx-5" />}
               <ul aria-label={g.label || undefined} className="flex h-full">
                 {g.links.map((l, j) => (
                   <li key={j} className="h-full">
-                    {item(l, "relative flex h-full items-center whitespace-nowrap px-3 text-sm font-medium text-charcoal/65 transition-colors duration-300 after:absolute after:inset-x-3 after:-bottom-px after:h-0.5 after:origin-left after:scale-x-0 after:bg-charcoal after:transition-transform after:duration-300 hover:text-charcoal hover:after:scale-x-100 aria-[current=page]:text-charcoal aria-[current=page]:after:scale-x-100")}
+                    {item(l, "relative flex h-full items-center whitespace-nowrap px-3 text-sm font-medium opacity-75 transition-opacity duration-300 after:absolute after:inset-x-3 after:-bottom-px after:h-0.5 after:origin-left after:scale-x-0 after:bg-current after:transition-transform after:duration-300 hover:opacity-100 hover:after:scale-x-100 aria-[current=page]:opacity-100 aria-[current=page]:after:scale-x-100")}
                   </li>
                 ))}
               </ul>
