@@ -610,7 +610,11 @@
           }
         ]
       }
-    ]
+    ],
+    "externalHeading": "Liputan di media lain",
+    "externalIntro": "Tulisan dan foto yang terbit di situs berita lain.",
+    "externalLabel": "Baca di situs",
+    "external": []
   },
   "about": {
     "title": "About",
