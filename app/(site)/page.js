@@ -4,7 +4,8 @@ import { safeHref } from "@/lib/safe";
 import { Photo, StoryGrid, TextLink } from "@/components/ui";
 
 export default async function Home() {
-  const { home, essays, journalism, site } = await getContent();
+  const { home, journalism, site } = await getContent();
+  const more = journalism.items.slice(3, 7);
   return (
     <>
       <section>
@@ -36,18 +37,19 @@ export default async function Home() {
       <section className="shell pt-28 md:pt-48">
         <div className="mb-12 flex flex-wrap items-end justify-between gap-6 md:mb-20">
           <h2 className="h-section">{home.essaysHeading}</h2>
-          <TextLink href="/photo-essays">{home.essaysLink}</TextLink>
+          <TextLink href="/journalism">{home.essaysLink}</TextLink>
         </div>
-        <StoryGrid items={essays.items.slice(0, 3)} base="/photo-essays" />
+        <StoryGrid items={journalism.items.slice(0, 3)} base="/journalism" />
       </section>
 
+      {more.length > 0 && (
       <section className="shell grid12 gap-y-10 pt-28 md:pt-48">
         <div className="md:col-span-4">
           <h2 className="h-section">{home.journalismHeading}</h2>
           <div className="mt-6"><TextLink href="/journalism">{home.journalismLink}</TextLink></div>
         </div>
         <ul className="border-t border-charcoal md:col-span-8">
-          {journalism.items.slice(0, 4).map((a) => (
+          {more.map((a) => (
             <li key={a.slug} className="border-b border-warm">
               <Link href={`/journalism/${a.slug}`} className="grid gap-2 py-7 transition-opacity hover:opacity-60 sm:grid-cols-[9rem_1fr] sm:gap-6">
                 <span className="meta pt-1">{a.date}</span>
@@ -57,6 +59,7 @@ export default async function Home() {
           ))}
         </ul>
       </section>
+      )}
 
       <section className="shell grid12 gap-y-8 pt-28 md:pt-48">
         <Photo src={home.aboutImage} alt={home.aboutHeading} ratio="4 / 5" className="md:col-span-4 md:col-start-2" />

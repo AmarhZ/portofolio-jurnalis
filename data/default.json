@@ -17,12 +17,12 @@
             "href": "/portfolio"
           },
           {
-            "label": "Photo Essays",
-            "href": "/photo-essays"
-          },
-          {
             "label": "Journalism",
             "href": "/journalism"
+          },
+          {
+            "label": "Desain",
+            "href": "/design"
           }
         ]
       },
@@ -52,8 +52,8 @@
     "title": "Cerita dari jarak dekat",
     "primaryLabel": "Lihat portofolio",
     "primaryHref": "/portfolio",
-    "secondaryLabel": "Baca photo essay",
-    "secondaryHref": "/photo-essays",
+    "secondaryLabel": "Baca liputan",
+    "secondaryHref": "/journalism",
     "selectedHeading": "Karya yang dibangun dari kedekatan, waktu, dan kepercayaan.",
     "tiles": [
       {
@@ -63,21 +63,21 @@
         "href": "/portfolio"
       },
       {
-        "title": "Photo Essays",
-        "text": "Cerita panjang yang dituturkan lewat rangkaian foto.",
+        "title": "Journalism",
+        "text": "Liputan, reportase, dan photo essay dari lapangan.",
         "image": "/placeholder/06.webp",
-        "href": "/photo-essays"
+        "href": "/journalism"
       },
       {
-        "title": "Journalism",
-        "text": "Liputan lapangan dan tulisan.",
+        "title": "Desain",
+        "text": "Poster, feed media sosial, dan banner.",
         "image": "/placeholder/10.webp",
-        "href": "/journalism"
+        "href": "/design"
       }
     ],
-    "essaysHeading": "Photo essay terbaru",
-    "essaysLink": "Lihat semua essay",
-    "journalismHeading": "Dari lapangan",
+    "essaysHeading": "Liputan terbaru",
+    "essaysLink": "Lihat semua liputan",
+    "journalismHeading": "Liputan lainnya",
     "journalismLink": "Lihat semua liputan",
     "aboutImage": "/placeholder/11.webp",
     "aboutHeading": "Mendengar dulu, memotret kemudian.",
@@ -95,7 +95,9 @@
         "category": "Dokumenter",
         "location": "Magelang",
         "year": "2025",
-        "alt": "Foto contoh: Lereng pagi"
+        "alt": "Foto contoh: Lereng pagi",
+        "credit": "",
+        "license": ""
       },
       {
         "image": "/placeholder/04.webp",
@@ -103,7 +105,9 @@
         "category": "Potret",
         "location": "Demak",
         "year": "2026",
-        "alt": "Foto contoh: Menunggu"
+        "alt": "Foto contoh: Menunggu",
+        "credit": "",
+        "license": ""
       },
       {
         "image": "/placeholder/07.webp",
@@ -111,7 +115,9 @@
         "category": "Dokumenter",
         "location": "Banjarmasin",
         "year": "2025",
-        "alt": "Foto contoh: Arus"
+        "alt": "Foto contoh: Arus",
+        "credit": "",
+        "license": ""
       },
       {
         "image": "/placeholder/10.webp",
@@ -119,7 +125,9 @@
         "category": "Potret",
         "location": "Bandung",
         "year": "2026",
-        "alt": "Foto contoh: Jendela"
+        "alt": "Foto contoh: Jendela",
+        "credit": "",
+        "license": ""
       },
       {
         "image": "/placeholder/03.webp",
@@ -127,7 +135,9 @@
         "category": "Lanskap",
         "location": "Demak",
         "year": "2026",
-        "alt": "Foto contoh: Garis pantai"
+        "alt": "Foto contoh: Garis pantai",
+        "credit": "",
+        "license": ""
       },
       {
         "image": "/placeholder/06.webp",
@@ -135,7 +145,9 @@
         "category": "Dokumenter",
         "location": "Banjarmasin",
         "year": "2025",
-        "alt": "Foto contoh: Perahu"
+        "alt": "Foto contoh: Perahu",
+        "credit": "",
+        "license": ""
       },
       {
         "image": "/placeholder/09.webp",
@@ -143,7 +155,9 @@
         "category": "Lanskap",
         "location": "Gunungkidul",
         "year": "2026",
-        "alt": "Foto contoh: Kemarau"
+        "alt": "Foto contoh: Kemarau",
+        "credit": "",
+        "license": ""
       },
       {
         "image": "/placeholder/08.webp",
@@ -151,7 +165,9 @@
         "category": "Dokumenter",
         "location": "Flores",
         "year": "2026",
-        "alt": "Foto contoh: Jalan pulang"
+        "alt": "Foto contoh: Jalan pulang",
+        "credit": "",
+        "license": ""
       },
       {
         "image": "/placeholder/02.webp",
@@ -159,7 +175,9 @@
         "category": "Lanskap",
         "location": "Demak",
         "year": "2026",
-        "alt": "Foto contoh: Pasang"
+        "alt": "Foto contoh: Pasang",
+        "credit": "",
+        "license": ""
       }
     ],
     "viewer": {
@@ -168,11 +186,12 @@
       "next": "Berikutnya"
     }
   },
-  "essays": {
-    "title": "Photo essays",
-    "intro": "Cerita jangka panjang tentang tempat dan orang-orang yang menghidupinya.",
-    "backLabel": "Semua photo essay",
-    "nextLabel": "Essay berikutnya",
+  "journalism": {
+    "title": "Journalism",
+    "intro": "Liputan, reportase, photo essay, dan catatan lapangan.",
+    "allLabel": "Semua",
+    "backLabel": "Semua liputan",
+    "nextLabel": "Liputan berikutnya",
     "items": [
       {
         "title": "Pesisir yang Perlahan Hilang",
@@ -191,7 +210,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "foto-penuh",
@@ -199,7 +220,9 @@
             "image": "/placeholder/03.webp",
             "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "kutipan",
@@ -207,7 +230,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "dua-foto",
@@ -215,7 +240,9 @@
             "image": "/placeholder/04.webp",
             "caption": "Detail.",
             "image2": "/placeholder/05.webp",
-            "caption2": "Suasana."
+            "caption2": "Suasana.",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "subjudul",
@@ -223,7 +250,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "teks",
@@ -231,9 +260,12 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           }
-        ]
+        ],
+        "coverCredit": ""
       },
       {
         "title": "Pagi di Pasar Terapung",
@@ -252,7 +284,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "foto-penuh",
@@ -260,7 +294,9 @@
             "image": "/placeholder/07.webp",
             "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "kutipan",
@@ -268,7 +304,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "dua-foto",
@@ -276,7 +314,9 @@
             "image": "/placeholder/08.webp",
             "caption": "Detail.",
             "image2": "/placeholder/09.webp",
-            "caption2": "Suasana."
+            "caption2": "Suasana.",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "subjudul",
@@ -284,7 +324,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "teks",
@@ -292,9 +334,12 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           }
-        ]
+        ],
+        "coverCredit": ""
       },
       {
         "title": "Penjaga Gunung",
@@ -313,7 +358,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "foto-penuh",
@@ -321,7 +368,9 @@
             "image": "/placeholder/10.webp",
             "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "kutipan",
@@ -329,7 +378,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "dua-foto",
@@ -337,7 +388,9 @@
             "image": "/placeholder/03.webp",
             "caption": "Detail.",
             "image2": "/placeholder/06.webp",
-            "caption2": "Suasana."
+            "caption2": "Suasana.",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "subjudul",
@@ -345,7 +398,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "teks",
@@ -353,19 +408,13 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           }
-        ]
-      }
-    ]
-  },
-  "journalism": {
-    "title": "Journalism",
-    "intro": "Liputan, reportase, dan catatan lapangan.",
-    "allLabel": "Semua",
-    "backLabel": "Semua liputan",
-    "nextLabel": "Liputan berikutnya",
-    "items": [
+        ],
+        "coverCredit": ""
+      },
       {
         "title": "Ketika Sekolah Berjarak Dua Jam Perjalanan",
         "slug": "ketika-sekolah-berjarak-dua-jam-perjalanan",
@@ -383,7 +432,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "foto-penuh",
@@ -391,7 +442,9 @@
             "image": "/placeholder/02.webp",
             "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "kutipan",
@@ -399,7 +452,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "dua-foto",
@@ -407,7 +462,9 @@
             "image": "/placeholder/05.webp",
             "caption": "Detail.",
             "image2": "/placeholder/09.webp",
-            "caption2": "Suasana."
+            "caption2": "Suasana.",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "subjudul",
@@ -415,7 +472,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "teks",
@@ -423,9 +482,12 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           }
-        ]
+        ],
+        "coverCredit": ""
       },
       {
         "title": "Buruh Angkut di Pelabuhan Lama",
@@ -444,7 +506,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "foto-penuh",
@@ -452,7 +516,9 @@
             "image": "/placeholder/06.webp",
             "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "kutipan",
@@ -460,7 +526,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "dua-foto",
@@ -468,7 +536,9 @@
             "image": "/placeholder/07.webp",
             "caption": "Detail.",
             "image2": "/placeholder/01.webp",
-            "caption2": "Suasana."
+            "caption2": "Suasana.",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "subjudul",
@@ -476,7 +546,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "teks",
@@ -484,9 +556,12 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           }
-        ]
+        ],
+        "coverCredit": ""
       },
       {
         "title": "Air Bersih yang Harus Diantre",
@@ -505,7 +580,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "foto-penuh",
@@ -513,7 +590,9 @@
             "image": "/placeholder/04.webp",
             "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "kutipan",
@@ -521,7 +600,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "dua-foto",
@@ -529,7 +610,9 @@
             "image": "/placeholder/02.webp",
             "caption": "Detail.",
             "image2": "/placeholder/10.webp",
-            "caption2": "Suasana."
+            "caption2": "Suasana.",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "subjudul",
@@ -537,7 +620,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "teks",
@@ -545,9 +630,12 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           }
-        ]
+        ],
+        "coverCredit": ""
       },
       {
         "title": "Ruang Latihan di Gang Sempit",
@@ -566,7 +654,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "foto-penuh",
@@ -574,7 +664,9 @@
             "image": "/placeholder/08.webp",
             "caption": "Keterangan contoh: tulis siapa, apa, di mana, dan kapan foto diambil.",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "kutipan",
@@ -582,7 +674,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "dua-foto",
@@ -590,7 +684,9 @@
             "image": "/placeholder/06.webp",
             "caption": "Detail.",
             "image2": "/placeholder/03.webp",
-            "caption2": "Suasana."
+            "caption2": "Suasana.",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "subjudul",
@@ -598,7 +694,9 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           },
           {
             "type": "teks",
@@ -606,15 +704,19 @@
             "image": "",
             "caption": "",
             "image2": "",
-            "caption2": ""
+            "caption2": "",
+            "credit": "",
+            "credit2": ""
           }
-        ]
+        ],
+        "coverCredit": ""
       }
     ],
     "externalHeading": "Liputan di media lain",
     "externalIntro": "Tulisan dan foto yang terbit di situs berita lain.",
     "externalLabel": "Baca di situs",
-    "external": []
+    "external": [],
+    "relatedLabel": "Liputan terkait"
   },
   "about": {
     "title": "About",
@@ -662,7 +764,9 @@
         "title": "Lokakarya",
         "text": "Kelas bercerita lewat foto."
       }
-    ]
+    ],
+    "downloadsHeading": "Unduhan",
+    "downloads": []
   },
   "contact": {
     "title": "Contact",
@@ -704,5 +808,158 @@
       }
     ],
     "copyright": "© 2026 Amar Hamzah A. Seluruh foto dilindungi hak cipta."
+  },
+  "design": {
+    "title": "Desain",
+    "intro": "Desain poster, feed media sosial, dan banner. Klik gambar untuk memperbesar.",
+    "closeLabel": "Tutup",
+    "posterHeading": "Desain poster",
+    "posterIntro": "Poster acara, pameran, dan kampanye.",
+    "posters": [
+      {
+        "image": "/placeholder/04.webp",
+        "title": "Poster pameran foto",
+        "client": "Proyek contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Poster pameran foto",
+        "slug": "poster-pameran-foto",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      },
+      {
+        "image": "/placeholder/10.webp",
+        "title": "Poster diskusi publik",
+        "client": "Proyek contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Poster diskusi publik",
+        "slug": "poster-diskusi-publik",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      },
+      {
+        "image": "/placeholder/11.webp",
+        "title": "Poster festival",
+        "client": "Proyek contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Poster festival",
+        "slug": "poster-festival",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      }
+    ],
+    "feedHeading": "Desain feed",
+    "feedIntro": "Rangkaian unggahan untuk Instagram dan media sosial lain.",
+    "feeds": [
+      {
+        "image": "/placeholder/01.webp",
+        "title": "Unggahan 1",
+        "client": "Akun contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Unggahan 1",
+        "slug": "unggahan-1",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      },
+      {
+        "image": "/placeholder/02.webp",
+        "title": "Unggahan 2",
+        "client": "Akun contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Unggahan 2",
+        "slug": "unggahan-2",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      },
+      {
+        "image": "/placeholder/03.webp",
+        "title": "Unggahan 3",
+        "client": "Akun contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Unggahan 3",
+        "slug": "unggahan-3",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      },
+      {
+        "image": "/placeholder/05.webp",
+        "title": "Unggahan 4",
+        "client": "Akun contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Unggahan 4",
+        "slug": "unggahan-4",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      },
+      {
+        "image": "/placeholder/06.webp",
+        "title": "Unggahan 5",
+        "client": "Akun contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Unggahan 5",
+        "slug": "unggahan-5",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      },
+      {
+        "image": "/placeholder/07.webp",
+        "title": "Unggahan 6",
+        "client": "Akun contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Unggahan 6",
+        "slug": "unggahan-6",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      }
+    ],
+    "bannerHeading": "Desain banner",
+    "bannerIntro": "Banner situs, spanduk, dan header.",
+    "banners": [
+      {
+        "image": "/placeholder/01.webp",
+        "title": "Banner situs",
+        "client": "Proyek contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Banner situs",
+        "slug": "banner-situs",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      },
+      {
+        "image": "/placeholder/08.webp",
+        "title": "Banner acara",
+        "client": "Proyek contoh",
+        "year": "2026",
+        "alt": "Desain contoh: Banner acara",
+        "slug": "banner-acara",
+        "role": "",
+        "tools": "",
+        "description": "Deskripsi proyek contoh. Ceritakan tujuan desain, kebutuhan klien, dan hasilnya.",
+        "gallery": []
+      }
+    ],
+    "backLabel": "Semua desain",
+    "roleLabel": "Peran",
+    "toolsLabel": "Alat",
+    "nextLabel": "Proyek berikutnya"
   }
 }

@@ -21,6 +21,7 @@ function List({ heading, items }) {
 
 export default async function About() {
   const { about } = await getContent();
+  const files = about.downloads.filter((f) => f.label && f.file);
   return (
     <>
       <PageIntro title={about.title} intro={about.intro} />
@@ -42,6 +43,24 @@ export default async function About() {
             ))}
           </div>
         </section>
+        {files.length > 0 && (
+          <section className="grid12 gap-y-6 border-t border-charcoal pt-8">
+            <h2 className="font-display text-2xl font-medium md:col-span-4">{about.downloadsHeading}</h2>
+            <ul className="md:col-span-8">
+              {files.map((f, i) => (
+                <li key={i} className="border-b border-warm">
+                  <a href={f.file} className="group flex items-baseline justify-between gap-6 py-4">
+                    <span>
+                      <span className="block transition-opacity duration-300 group-hover:opacity-60">{f.label}</span>
+                      {f.note && <span className="meta">{f.note}</span>}
+                    </span>
+                    <span className="link shrink-0">Unduh PDF</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
       </div>
     </>
   );

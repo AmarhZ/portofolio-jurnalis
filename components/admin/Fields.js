@@ -66,6 +66,39 @@ function ImageField({ label, value, onChange }) {
   );
 }
 
+function FileField({ label, value, onChange }) {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const picker = useRef(null);
+  async function upload(file) {
+    if (!file) return;
+    setBusy(true); setError("");
+    try {
+      const body = new FormData();
+      body.append("file", file);
+      const res = await fetch("/api/admin/file", { method: "POST", body });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) throw new Error(data.error || "Unggah gagal.");
+      onChange(data.url);
+    } catch (e) { setError(e.message); }
+    setBusy(false);
+    picker.current.value = "";
+  }
+  return (
+    <div>
+      <p className="mb-1.5 text-sm font-medium">{label}</p>
+      <input className={input} aria-label={`${label}: alamat`} value={value} onChange={(e) => onChange(e.target.value)} placeholder="Unggah PDF atau tempel alamat file" />
+      <input ref={picker} type="file" accept="application/pdf" hidden onChange={(e) => upload(e.target.files[0])} />
+      <div className="mt-2 flex flex-wrap items-center gap-2">
+        <button type="button" className={small} disabled={busy} onClick={() => picker.current.click()}>{busy ? "Mengunggah…" : "Unggah PDF"}</button>
+        {value && <a className={small} href={value} target="_blank" rel="noreferrer">Lihat file</a>}
+        {value && <button type="button" className={small} onClick={() => onChange("")}>Kosongkan</button>}
+      </div>
+      <p role="alert" className="mt-1 text-xs">{error}</p>
+    </div>
+  );
+}
+
 // Kunci stabil per item agar status buka/tutup tidak tertukar saat urutan berubah.
 const ids = new WeakMap();
 let counter = 0;
@@ -118,6 +151,7 @@ export default function Fields({ fields, value, onChange }) {
         const v = value[f.key];
         const set = (x) => onChange({ ...value, [f.key]: x });
         if (f.type === "list") return <ListField key={f.key} field={f} value={v} onChange={set} />;
+        if (f.type === "file") return <FileField key={f.key} label={f.label} value={v} onChange={set} />;
         if (f.type === "image") return <ImageField key={f.key} label={f.label} value={v} onChange={set} />;
         if (f.type === "group") return <fieldset key={f.key} className="border border-warm p-4"><legend className="px-2 text-sm font-medium">{f.label}</legend><Fields fields={f.fields} value={v} onChange={set} /></fieldset>;
         return (

@@ -41,6 +41,7 @@ export default function Gallery({ photos, allLabel, labels }) {
             <figcaption className="mt-4 flex flex-wrap items-baseline justify-between gap-2">
               <span className="font-display text-lg">{p.title}</span>
               <span className="meta">{[p.location, p.year].filter(Boolean).join(", ")}</span>
+              {(p.credit || p.license) && <span className="meta w-full">{[p.credit && `Foto: ${p.credit}`, p.license].filter(Boolean).join(", ")}</span>}
             </figcaption>
           </figure>
         ))}
@@ -54,7 +55,7 @@ export default function Gallery({ photos, allLabel, labels }) {
             <img src={current.image} alt={current.alt || current.title} className="min-h-0 flex-1 object-contain" />
             <div className="flex items-center justify-between gap-4 text-sm">
               <button type="button" onClick={() => step(-1)} className="focus-visible:outline-paper">{labels.prev}</button>
-              <p className="text-center text-paper/75">{[current.title, current.location].filter(Boolean).join(", ")}</p>
+              <p className="text-center text-paper/75">{[current.title, current.location, current.credit && `Foto: ${current.credit}`].filter(Boolean).join(", ")}</p>
               <button type="button" onClick={() => step(1)} className="focus-visible:outline-paper">{labels.next}</button>
             </div>
           </div>

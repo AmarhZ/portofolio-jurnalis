@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import Fields from "./Fields";
 import { SECTIONS } from "@/lib/schema";
 
-const PREVIEW = { home: "/", portfolio: "/portfolio", essays: "/photo-essays", journalism: "/journalism", about: "/about", contact: "/contact" };
+const PREVIEW = { home: "/", portfolio: "/portfolio", journalism: "/journalism", design: "/design", about: "/about", contact: "/contact" };
 
 export default function Dashboard({ initial, messages: initialMessages }) {
   const router = useRouter();

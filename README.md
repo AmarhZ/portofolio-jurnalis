@@ -24,8 +24,8 @@ Membuat SESSION_SECRET: `node -e "console.log(require('crypto').randomBytes(32).
 |---|---|
 | `/` | Main page |
 | `/portfolio` | Galeri dengan filter kategori dan tampilan layar penuh |
-| `/photo-essays`, `/photo-essays/[slug]` | Daftar dan halaman essay |
-| `/journalism`, `/journalism/[slug]` | Daftar dan halaman liputan |
+| `/design`, `/design/[slug]` | Desain poster, feed, banner, dan halaman tiap proyek |
+| `/journalism`, `/journalism/[slug]` | Daftar dan halaman liputan, termasuk photo essay |
 | `/about`, `/contact` | Profil dan formulir kontak |
 | `/admin` | Panel admin |
 
@@ -54,3 +54,14 @@ Warna dan font ada di `app/globals.css` (blok `@theme`): Charcoal `#171717`, Off
 Grey `#858585`, Warm grey `#D9D6CF`. Font: DM Sans (judul) dan Inter (teks).
 
 Gambar di `public/placeholder/` adalah gambar buatan sebagai pengganti. Cerita dan data lain adalah contoh.
+
+## Memperbarui dari versi lama
+Folder ini sudah berisi semua pembaruan (animasi pembuka, navbar, tautan berita, halaman Desain,
+unduhan PDF, kredit foto, liputan terkait). Tidak perlu memasang zip update satu per satu.
+
+1. Ganti isi folder proyek Anda dengan isi folder ini. **Jangan timpa `.env.local`** dan jangan hapus folder `.git`.
+2. Hapus folder lama `app/(site)/photo-essays` bila masih ada (halaman itu sudah digabung ke Journalism).
+3. `npm install`, lalu `git add -A`, `git commit -m "Versi lengkap"`, dan `git push`.
+
+Konten di Neon tidak perlu diubah: kolom dan tabel baru dibuat otomatis, dan data lama disesuaikan saat dibuka.
+Klik **Simpan perubahan** di admin sekali agar penyesuaian itu tersimpan permanen.

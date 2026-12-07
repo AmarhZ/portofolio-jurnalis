@@ -28,7 +28,7 @@ export default async function Design() {
             <p className="mt-5 max-w-sm leading-relaxed text-charcoal/70">{design[g.intro]}</p>
             {g.size && <p className="meta mt-3">{g.size}</p>}
           </div>
-          <div className="md:col-span-12"><DesignGrid items={design[g.items].filter((x) => x.image)} columns={g.columns} ratio={g.ratio} closeLabel={design.closeLabel} /></div>
+          <div className="md:col-span-12"><DesignGrid items={design[g.items].filter((x) => x.image)} columns={g.columns} ratio={g.ratio} /></div>
         </section>
       ))}
     </>
