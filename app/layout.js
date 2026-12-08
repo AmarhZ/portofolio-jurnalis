@@ -17,7 +17,7 @@ export const viewport = { themeColor: "#F5F4F0" };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="id">
+    <html lang="id" suppressHydrationWarning>
       <body>{children}</body>
     </html>
   );

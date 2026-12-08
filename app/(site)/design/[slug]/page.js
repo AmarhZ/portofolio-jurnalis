@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Paragraphs, Photo, meta } from "@/components/ui";
+import ShareButton from "@/components/ShareButton";
 import { getContent } from "@/lib/content";
 
 async function find(slug) {
@@ -24,7 +25,7 @@ export default async function DesignProject({ params }) {
   return (
     <article>
       <header className="shell grid12 gap-y-8 pb-12 pt-14 md:pb-20 md:pt-24">
-        <p className="meta md:col-span-12"><Link href="/design" className="link">{design.backLabel}</Link></p>
+        <div className="meta flex flex-wrap items-center justify-between gap-4 md:col-span-12"><Link href="/design" className="link">{design.backLabel}</Link><ShareButton title={item.title} /></div>
         <h1 className="display text-[clamp(2.5rem,6vw,5.5rem)] md:col-span-11">{item.title}</h1>
       </header>
       <div className="shell grid12 gap-y-12">

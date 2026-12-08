@@ -1,10 +1,11 @@
 import Link from "next/link";
 import { safeHref } from "@/lib/safe";
+import { srcSet } from "@/lib/img";
 
-export function Photo({ src, alt, ratio, className = "", priority = false }) {
+export function Photo({ src, alt, ratio, className = "", priority = false, sizes }) {
   return (
     <span className={`frame ${className}`} style={ratio ? { aspectRatio: ratio } : undefined}>
-      {src ? <img src={src} alt={alt || ""} loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : undefined} /> : null}
+      {src ? <img src={src} srcSet={srcSet(src)} sizes={sizes || (priority ? "100vw" : "(min-width: 768px) 50vw, 100vw")} alt={alt || ""} loading={priority ? "eager" : "lazy"} fetchPriority={priority ? "high" : undefined} /> : null}
     </span>
   );
 }

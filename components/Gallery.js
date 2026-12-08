@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
+import { srcSet } from "@/lib/img";
 
 const SPANS = [
   "md:col-span-7", "md:col-span-4 md:col-start-9 md:mt-32",
@@ -36,7 +37,7 @@ export default function Gallery({ photos, allLabel, labels }) {
         {list.map((p, i) => (
           <figure key={`${p.image}-${i}`} className={SPANS[i % SPANS.length]}>
             <button type="button" className="group block w-full cursor-zoom-in overflow-hidden bg-warm" onClick={() => setIndex(i)} aria-label={`Perbesar: ${p.title}`}>
-              <img src={p.image} alt={p.alt || p.title} loading={i < 2 ? "eager" : "lazy"} className="w-full transition duration-700 group-hover:scale-[1.025]" />
+              <img src={p.image} srcSet={srcSet(p.image)} sizes="(min-width: 768px) 60vw, 100vw" alt={p.alt || p.title} loading={i < 2 ? "eager" : "lazy"} className="w-full transition duration-700 group-hover:scale-[1.025]" />
             </button>
             <figcaption className="mt-4 flex flex-wrap items-baseline justify-between gap-2">
               <span className="font-display text-lg">{p.title}</span>
@@ -48,15 +49,15 @@ export default function Gallery({ photos, allLabel, labels }) {
       </div>
       <dialog ref={dialog} aria-label="Tampilan foto" onClose={() => setIndex(null)}
         onKeyDown={(e) => { if (e.key === "ArrowRight") step(1); if (e.key === "ArrowLeft") step(-1); }}
-        className="m-0 h-dvh max-h-none w-screen max-w-none bg-charcoal p-5 text-paper md:p-10">
+        className="m-0 h-dvh max-h-none w-screen max-w-none bg-[#171717] p-5 text-[#f5f4f0] md:p-10">
         {current && (
           <div className="flex h-full flex-col gap-4">
-            <div className="flex justify-end"><button type="button" onClick={() => setIndex(null)} className="text-sm focus-visible:outline-paper">{labels.close}</button></div>
+            <div className="flex justify-end"><button type="button" onClick={() => setIndex(null)} className="text-sm focus-visible:outline-[#f5f4f0]">{labels.close}</button></div>
             <img src={current.image} alt={current.alt || current.title} className="min-h-0 flex-1 object-contain" />
             <div className="flex items-center justify-between gap-4 text-sm">
-              <button type="button" onClick={() => step(-1)} className="focus-visible:outline-paper">{labels.prev}</button>
-              <p className="text-center text-paper/75">{[current.title, current.location, current.credit && `Foto: ${current.credit}`].filter(Boolean).join(", ")}</p>
-              <button type="button" onClick={() => step(1)} className="focus-visible:outline-paper">{labels.next}</button>
+              <button type="button" onClick={() => step(-1)} className="focus-visible:outline-[#f5f4f0]">{labels.prev}</button>
+              <p className="text-center text-[#f5f4f0]/75">{[current.title, current.location, current.credit && `Foto: ${current.credit}`].filter(Boolean).join(", ")}</p>
+              <button type="button" onClick={() => step(1)} className="focus-visible:outline-[#f5f4f0]">{labels.next}</button>
             </div>
           </div>
         )}

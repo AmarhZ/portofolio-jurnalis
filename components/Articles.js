@@ -1,6 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useState } from "react";
+import { srcSet } from "@/lib/img";
 
 export default function Articles({ items, allLabel }) {
   const categories = [...new Set(items.map((a) => a.category).filter(Boolean))];
@@ -19,7 +20,7 @@ export default function Articles({ items, allLabel }) {
       </div>
       {lead && (
         <Link href={`/journalism/${lead.slug}`} className="grid12 gap-y-6 border-b border-warm py-10 md:py-16">
-          <span className="frame aspect-[3/2] md:col-span-8"><img src={lead.cover} alt={lead.coverAlt} /></span>
+          <span className="frame aspect-[3/2] md:col-span-8"><img src={lead.cover} srcSet={srcSet(lead.cover)} sizes="(min-width: 768px) 66vw, 100vw" alt={lead.coverAlt} /></span>
           <span className="self-end md:col-span-4">
             <span className="meta block">{[lead.category, lead.date].filter(Boolean).join(", ")}</span>
             <span className="h-section mt-3 block">{lead.title}</span>
@@ -36,7 +37,7 @@ export default function Articles({ items, allLabel }) {
                 <span className="block font-display text-2xl leading-snug tracking-tight md:text-3xl">{a.title}</span>
                 <span className="mt-3 block max-w-xl leading-relaxed text-charcoal/70">{a.excerpt}</span>
               </span>
-              <span className="frame aspect-[4/3] md:col-span-3 md:col-start-10"><img src={a.cover} alt={a.coverAlt} loading="lazy" /></span>
+              <span className="frame aspect-[4/3] md:col-span-3 md:col-start-10"><img src={a.cover} srcSet={srcSet(a.cover)} sizes="(min-width: 768px) 25vw, 100vw" alt={a.coverAlt} loading="lazy" /></span>
             </Link>
           </li>
         ))}

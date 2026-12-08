@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Photo, Paragraphs, meta } from "./ui";
+import ShareButton from "./ShareButton";
 
 function Figure({ src, alt, caption, credit, ratio, className }) {
   if (!src) return null;
@@ -42,7 +43,7 @@ export default function Story({ story, base, labels }) {
   return (
     <article>
       <header className="shell grid12 gap-y-8 pb-12 pt-14 md:pb-20 md:pt-24">
-        <p className="meta md:col-span-12"><Link href={base} className="link">{labels.back}</Link></p>
+        <div className="meta flex flex-wrap items-center justify-between gap-4 md:col-span-12"><Link href={base} className="link">{labels.back}</Link><ShareButton title={item.title} /></div>
         <h1 className="display text-[clamp(2.75rem,7vw,6.5rem)] md:col-span-11">{item.title}</h1>
         <dl className="meta space-y-1 md:col-span-3">
           <div><dt className="sr-only">Lokasi dan waktu</dt><dd>{meta(item.location, item.date)}</dd></div>

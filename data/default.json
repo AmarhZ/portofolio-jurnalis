@@ -184,7 +184,10 @@
       "close": "Tutup",
       "prev": "Sebelumnya",
       "next": "Berikutnya"
-    }
+    },
+    "defaultTheme": "terang",
+    "themeDark": "Tampilan gelap",
+    "themeLight": "Tampilan terang"
   },
   "journalism": {
     "title": "Journalism",
